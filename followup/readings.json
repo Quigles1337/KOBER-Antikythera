@@ -1,0 +1,177 @@
+{
+  "object": "Antikythera Mechanism, National Archaeological Museum, Athens X 15087, Saros scale",
+  "numbering": "1-based Saros cells as in F08, F14, IAM16 and IJ19. Each month below is the printed cell number. No fitting or shift.",
+  "sources": {
+    "F08": "Freeth et al. 2008, Supplementary Notes 4, Fig. 16 pp. 27-28 and section 4.3. https://www.nature.com/nature/journal/v454/n7204/extref/nature07130-s1.pdf#page=27",
+    "F14": "Freeth 2014, Glyph distribution and Fig. 6A. https://pmc.ncbi.nlm.nih.gov/articles/PMC4116162/",
+    "IAM16": "Anastasiou et al. 2016, sections 4.3-4.4 and 4.7, pp. 154-162, 181-183, especially n. 34. https://doi.org/10.1484/J.ALMAGEST.5.110735",
+    "IJ19": "Iversen and Jones 2019, Fig. 1, sections 2.4-2.5 (edition and apparatus), 3.3 and 4.1. https://link.springer.com/article/10.1007/s00407-019-00229-9"
+  },
+  "readings": [
+    {
+      "id": "IJ19-026-L",
+      "month": 26,
+      "kind": "lunar",
+      "status": "observed",
+      "value": true,
+      "basis": "known",
+      "locator": "IJ19 2.4-2.5, cell 26 line 1. Fragment F, IAM16 4.4 CT.",
+      "note": "Clear initial sigma. IAM16's dotted eta concerns the index on line 3.",
+      "history": "F08 Fig. 16 F-1.7 lunar. IJ19 also traces this sign to the 2014 edition."
+    },
+    {
+      "id": "IJ19-079-L",
+      "month": 79,
+      "kind": "lunar",
+      "status": "observed",
+      "value": true,
+      "basis": "known",
+      "locator": "IJ19 2.4-2.5, cell 79 line 1. Fragment F, IAM16 4.4 CT.",
+      "note": "Undotted initial sigma. Earlier changes to the hour leave the type intact.",
+      "history": "F08 Fig. 16 F/2.5 lunar and section 4.3 uses this cell to constrain the lunar sequence. IJ19 cites the same type in 2014."
+    },
+    {
+      "id": "IJ19-114-L",
+      "month": 114,
+      "kind": "lunar",
+      "status": "observed",
+      "value": true,
+      "basis": "known",
+      "locator": "IJ19 2.4-2.5, cell 114 line 1. Fragment E, IAM16 4.4 CT.",
+      "note": "Initial sigma unqualified. The later clarifications concern the numeral and index.",
+      "history": "F08 Fig. 16 E/3.1 lunar. IJ19 gives the same initial sign for 2014."
+    },
+    {
+      "id": "IJ19-120-L",
+      "month": 120,
+      "kind": "lunar",
+      "status": "observed",
+      "value": true,
+      "basis": "known",
+      "locator": "IJ19 2.4-2.5, cell 120 line 1. Fragment A, IAM16 4.4 CT.",
+      "note": "Undotted sigma on line 1. The damaged hour on line 2 is immaterial to this reading.",
+      "history": "F08 Fig. 16 A-3.1 lunar. IJ19 lists 2014 variants on lines 2 and 3."
+    },
+    {
+      "id": "IJ19-131-S",
+      "month": 131,
+      "kind": "solar",
+      "status": "observed",
+      "value": true,
+      "basis": "known",
+      "locator": "IJ19 2.4-2.5, cell 131 line 2. Fragment F, IAM16 4.4 CT.",
+      "note": "The solar eta begins line 2. The separate barred eta on line 3 is an index. Uncertainty in the night abbreviation does not affect the type.",
+      "history": "F08 Fig. 16 F-3.1 double. IJ19 gives a line 2 solar sign in the 2014 reading."
+    },
+    {
+      "id": "IJ19-178-S",
+      "month": 178,
+      "kind": "solar",
+      "status": "observed",
+      "value": true,
+      "basis": "known",
+      "locator": "IJ19 2.4-2.5, cell 178 line 2. Fragment A, IAM16 4.4 PTM.",
+      "note": "Undotted eta at the start of the second line. The first line begins with a separate lunar sign.",
+      "history": "F08 Fig. 16 A-4.2 double. IJ19 traces the eta through Price and Stamires, 2006, 2008 and 2014."
+    },
+    {
+      "id": "IJ19-184-S",
+      "month": 184,
+      "kind": "solar",
+      "status": "observed",
+      "value": true,
+      "basis": "strengthened",
+      "locator": "IJ19 2.4-2.5, cell 184 line 2, photographs of Fragment A. Compare IAM16 4.4 PTM.",
+      "note": "Only IJ19 supplies the secure reading used here. The authors report photographic clarity for the eta. The damaged lower corner belongs to the index sigma on line 3.",
+      "history": "F08 Fig. 16 A-4.8 already classified double. IJ19 records restoration of the eta in 2008 and 2014 and a dotted eta in IAM16. Prior classification and photo history preclude a claim of independence."
+    },
+    {
+      "id": "IAM16-061-L",
+      "month": 61,
+      "kind": "lunar",
+      "status": "observed",
+      "value": true,
+      "basis": "unresolved",
+      "locator": "IAM16 4.4 pp. 158-161 and 4.7 p. 181, cell 61 line 1, Fragment E CT. IJ19 2.5.",
+      "note": "An initial sigma survives in part. IJ19 reports its clear left half and loss of the rest of the cell. No other type is inferred.",
+      "history": "Shown as reconstructed in F14 Fig. 6A. Reported in IAM16 before IJ19. The 2012 draft and exchanges described on pp. 154-155 n. 34 leave prior access to this particular trace unresolved."
+    },
+    {
+      "id": "IJ19-008-S",
+      "month": 8,
+      "kind": "solar",
+      "status": "uncertain",
+      "value": true,
+      "basis": "excluded",
+      "locator": "Fragment A CT A6, IAM16 4.4 p. 160 and 4.7 p. 181. IJ19 Fig. 1 and 2.4-2.5, cell 8 line 2.",
+      "note": "Faint traces. The eta carries an underdot despite a positive entry in IJ19 Table 1.",
+      "history": "IAM16 favors a double glyph but cannot securely distinguish it from lunar alone."
+    },
+    {
+      "id": "IJ19-073-L",
+      "month": 73,
+      "kind": "lunar",
+      "status": "uncertain",
+      "value": null,
+      "basis": "excluded",
+      "locator": "Fragment A, IJ19 2.5, cells 73-74.",
+      "note": "A possible dividing line survives. No secure letters are reported in 73.",
+      "history": "A reattached piece leaves most of the relevant cell unaccounted for."
+    },
+    {
+      "id": "IJ19-078-L",
+      "month": 78,
+      "kind": "lunar",
+      "status": "uncertain",
+      "value": null,
+      "basis": "excluded",
+      "locator": "Fragment F CT, IJ19 2.4-2.5 and Table 1, cell 78. F14 Fig. 4.",
+      "note": "Solar eta and a following space on line 1. No separate audit of detection coverage for a lunar sign. Damage on line 2 concerns the time.",
+      "history": "Already a solar calibration cell. No complementary negative inferred."
+    },
+    {
+      "id": "IJ19-113-S",
+      "month": 113,
+      "kind": "solar",
+      "status": "uncertain",
+      "value": null,
+      "basis": "excluded",
+      "locator": "Saros scale, IJ19 Table 1, cell 113. IAM16 p. 182 n. 91.",
+      "note": "The table indicates no eclipses. I could not verify sufficient readable surface for an observed absence of either type.",
+      "history": "The earlier discussion of omitted predictions is insufficient evidence of preservation."
+    },
+    {
+      "id": "IJ19-149-S",
+      "month": 149,
+      "kind": "solar",
+      "status": "missing",
+      "value": null,
+      "basis": "excluded",
+      "locator": "Saros scale, IJ19 3.3 point 5, cell 149. IAM16 pp. 181-182 n. 90.",
+      "note": "The authors explicitly identify this cell as lost. Neither sign can be read here.",
+      "history": "F14 and later reconstructions discuss its solar prediction. The original model entry remains separate in data/calibration.json."
+    },
+    {
+      "id": "IJ19-189-S",
+      "month": 189,
+      "kind": "solar",
+      "status": "uncertain",
+      "value": null,
+      "basis": "excluded",
+      "locator": "Saros scale, IJ19 4.1, cell 189, discussion of the upper latitude limit.",
+      "note": "The authors explicitly describe an extant vacant cell. The reviewed material did not establish legibility across the necessary surface for this audit.",
+      "history": "An author-reported vacancy used as a constraint in IJ19. Prior isolation from the 2014 fit is unestablished."
+    },
+    {
+      "id": "IJ19-213-L",
+      "month": 213,
+      "kind": "lunar",
+      "status": "reconstructed",
+      "value": true,
+      "basis": "excluded",
+      "locator": "IJ19 4.1, discussion of cells 213 and 214 and the index letters in Back Plate Inscription line 31.",
+      "note": "The proposed lunar sign at 213 is a deduction from a sequence and index assignment. No direct sigma at this position was established.",
+      "history": "A competing reconstruction. Its disagreement with D66 is recorded separately from observed contradictions."
+    }
+  ]
+}

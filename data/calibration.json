@@ -1,0 +1,62 @@
+{
+  "role": "calibration",
+  "source": "F14",
+  "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4116162/",
+  "basis": "Selected published readings and explicit model outputs from the paper used to set the rules.",
+  "readings": [
+    {
+      "id": "F14-013-S",
+      "month": 13,
+      "kind": "solar",
+      "status": "observed",
+      "value": true,
+      "locator": "Saros 13, Fig. 6B, bright orange solar cell and Glyph distribution",
+      "note": "Freeth uses this glyph to choose the descending node."
+    },
+    {
+      "id": "F14-078-S",
+      "month": 78,
+      "kind": "solar",
+      "status": "observed",
+      "value": true,
+      "locator": "Saros 78, Fig. 4, labeled inset and worked example",
+      "note": "Red eta. No negative lunar reading is inferred."
+    },
+    {
+      "id": "F14-137-L",
+      "month": 137,
+      "kind": "lunar",
+      "status": "observed",
+      "value": true,
+      "locator": "Saros 137, Fig. 4, labeled inset, first line",
+      "note": "Red sigma. The separate daytime notation is outside scope."
+    },
+    {
+      "id": "F14-137-S",
+      "month": 137,
+      "kind": "solar",
+      "status": "observed",
+      "value": true,
+      "locator": "Saros 137, Fig. 4, labeled inset, second line",
+      "note": "Red eta as a solar sign."
+    },
+    {
+      "id": "F14-149-L",
+      "month": 149,
+      "kind": "lunar",
+      "status": "reconstructed",
+      "value": true,
+      "locator": "Glyph distribution, comparison of Glyph 149 with the earlier model",
+      "note": "Published EYM prediction only."
+    },
+    {
+      "id": "F14-149-S",
+      "month": 149,
+      "kind": "solar",
+      "status": "reconstructed",
+      "value": true,
+      "locator": "Glyph distribution, comparison of Glyph 149 with the earlier model",
+      "note": "EYM adds this prediction relative to the earlier model."
+    }
+  ]
+}

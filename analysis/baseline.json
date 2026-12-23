@@ -1,0 +1,219 @@
+{
+  "calibration": {
+    "basis": "Selected published readings and explicit model outputs from the paper used to set the rules.",
+    "counterexamples": 0,
+    "readings": [
+      {
+        "absence_basis": null,
+        "id": "F14-013-S",
+        "kind": "solar",
+        "locator": "Saros 13, Fig. 6B, bright orange solar cell and Glyph distribution",
+        "month": 13,
+        "note": "Freeth uses this glyph to choose the descending node.",
+        "outcome": "match",
+        "predicted": true,
+        "status": "observed",
+        "value": true
+      },
+      {
+        "absence_basis": null,
+        "id": "F14-078-S",
+        "kind": "solar",
+        "locator": "Saros 78, Fig. 4, labeled inset and worked example",
+        "month": 78,
+        "note": "Red eta. No negative lunar reading is inferred.",
+        "outcome": "match",
+        "predicted": true,
+        "status": "observed",
+        "value": true
+      },
+      {
+        "absence_basis": null,
+        "id": "F14-137-L",
+        "kind": "lunar",
+        "locator": "Saros 137, Fig. 4, labeled inset, first line",
+        "month": 137,
+        "note": "Red sigma. The separate daytime notation is outside scope.",
+        "outcome": "match",
+        "predicted": true,
+        "status": "observed",
+        "value": true
+      },
+      {
+        "absence_basis": null,
+        "id": "F14-137-S",
+        "kind": "solar",
+        "locator": "Saros 137, Fig. 4, labeled inset, second line",
+        "month": 137,
+        "note": "Red eta as a solar sign.",
+        "outcome": "match",
+        "predicted": true,
+        "status": "observed",
+        "value": true
+      },
+      {
+        "absence_basis": null,
+        "id": "F14-149-L",
+        "kind": "lunar",
+        "locator": "Glyph distribution, comparison of Glyph 149 with the earlier model",
+        "month": 149,
+        "note": "Published EYM prediction only.",
+        "outcome": "skipped",
+        "predicted": true,
+        "status": "reconstructed",
+        "value": true
+      },
+      {
+        "absence_basis": null,
+        "id": "F14-149-S",
+        "kind": "solar",
+        "locator": "Glyph distribution, comparison of Glyph 149 with the earlier model",
+        "month": 149,
+        "note": "EYM adds this prediction relative to the earlier model.",
+        "outcome": "skipped",
+        "predicted": true,
+        "status": "reconstructed",
+        "value": true
+      }
+    ],
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4116162/",
+    "role": "calibration",
+    "sha256": "6dc9e5820b1218206740d3fe4532fe336f0dde6cdf40c55673148d0fa86caf36",
+    "skipped": 2,
+    "source": "F14",
+    "tested": 4,
+    "verdict": "compatible"
+  },
+  "counts": {
+    "both": 15,
+    "glyphs": 51,
+    "lunar": 38,
+    "lunar_candidates": 41,
+    "lunar_only": 23,
+    "months": 223,
+    "none": 172,
+    "solar": 28,
+    "solar_only": 13,
+    "suppressed": 3
+  },
+  "gears": {
+    "checks": [
+      {
+        "actual": "940/4237",
+        "expected": "940/4237",
+        "id": "saros_turns_per_year",
+        "match": true
+      },
+      {
+        "actual": "1/12",
+        "expected": "1/12",
+        "id": "exeligmos_per_saros_turn",
+        "match": true
+      },
+      {
+        "actual": "235/12711",
+        "expected": "235/12711",
+        "id": "exeligmos_turns_per_year",
+        "match": true
+      },
+      {
+        "actual": "4",
+        "expected": "4",
+        "id": "saros_turns_in_223_months",
+        "match": true
+      },
+      {
+        "actual": "1",
+        "expected": "1",
+        "id": "exeligmos_turns_in_669_months",
+        "match": true
+      }
+    ],
+    "hypothetical_m3": 27,
+    "meshes": [
+      "b2/l1=64/38",
+      "l2/m1=53/96",
+      "m3/e3=27/223",
+      "e4/f1=188/53",
+      "f2/g1=30/54",
+      "g2/h1=20/60",
+      "h2/i1=15/60"
+    ],
+    "source": "F06, Supplementary Notes 3, pp. 19-20",
+    "status": "reconstructed"
+  },
+  "holdout": {
+    "basis": null,
+    "counterexamples": 0,
+    "readings": [],
+    "reference": null,
+    "role": "holdout",
+    "sha256": null,
+    "skipped": 0,
+    "source": null,
+    "tested": 0,
+    "verdict": "untested"
+  },
+  "hypothesis": {
+    "ascending": 289,
+    "descending": 66,
+    "full_eyu": 17,
+    "lunar_limit": 20,
+    "month_eyu": 38,
+    "new_eyu": 36,
+    "north_limit": 20,
+    "south_limit": 7,
+    "suppress_second": true,
+    "year_eyu": 446
+  },
+  "reproduction": {
+    "checks": 35,
+    "failures": [],
+    "matches_totals": true
+  },
+  "selected": [
+    {
+      "candidate": false,
+      "full": {
+        "eyu": 267,
+        "node": "A",
+        "north": 22,
+        "offset": -22
+      },
+      "glyph": "solar",
+      "lunar": false,
+      "new": {
+        "eyu": 286,
+        "node": "A",
+        "north": -3,
+        "offset": -3
+      },
+      "number": 78,
+      "solar": true
+    },
+    {
+      "candidate": true,
+      "full": {
+        "eyu": 289,
+        "node": "A",
+        "north": 0,
+        "offset": 0
+      },
+      "glyph": "both",
+      "lunar": true,
+      "new": {
+        "eyu": 308,
+        "node": "A",
+        "north": 19,
+        "offset": 19
+      },
+      "number": 149,
+      "solar": true
+    }
+  ],
+  "suppressed_months": [
+    38,
+    126,
+    173
+  ]
+}

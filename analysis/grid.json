@@ -1,0 +1,224 @@
+{
+  "calibration_sha256": "6dc9e5820b1218206740d3fe4532fe336f0dde6cdf40c55673148d0fa86caf36",
+  "compatible_with_observations_alone": 72,
+  "controls": [
+    {
+      "counts": {
+        "both": 15,
+        "glyphs": 54,
+        "lunar": 41,
+        "lunar_candidates": 41,
+        "lunar_only": 26,
+        "months": 223,
+        "none": 169,
+        "solar": 28,
+        "solar_only": 13,
+        "suppressed": 0
+      },
+      "first_reproduction_failure": {
+        "actual": 54,
+        "expected": 51,
+        "id": "glyphs",
+        "source": "F14 Glyph distribution"
+      },
+      "hypothesis": {
+        "ascending": 289,
+        "descending": 66,
+        "full_eyu": 17,
+        "lunar_limit": 20,
+        "month_eyu": 38,
+        "new_eyu": 36,
+        "north_limit": 20,
+        "south_limit": 7,
+        "suppress_second": false,
+        "year_eyu": 446
+      },
+      "observed_conflicts": []
+    },
+    {
+      "counts": {
+        "both": 22,
+        "glyphs": 57,
+        "lunar": 38,
+        "lunar_candidates": 41,
+        "lunar_only": 16,
+        "months": 223,
+        "none": 166,
+        "solar": 41,
+        "solar_only": 19,
+        "suppressed": 3
+      },
+      "first_reproduction_failure": {
+        "actual": 57,
+        "expected": 51,
+        "id": "glyphs",
+        "source": "F14 Glyph distribution"
+      },
+      "hypothesis": {
+        "ascending": 289,
+        "descending": 66,
+        "full_eyu": 17,
+        "lunar_limit": 20,
+        "month_eyu": 38,
+        "new_eyu": 36,
+        "north_limit": 20,
+        "south_limit": 20,
+        "suppress_second": true,
+        "year_eyu": 446
+      },
+      "observed_conflicts": []
+    },
+    {
+      "counts": {
+        "both": 16,
+        "glyphs": 50,
+        "lunar": 38,
+        "lunar_candidates": 41,
+        "lunar_only": 22,
+        "months": 223,
+        "none": 173,
+        "solar": 28,
+        "solar_only": 12,
+        "suppressed": 3
+      },
+      "first_reproduction_failure": {
+        "actual": 50,
+        "expected": 51,
+        "id": "glyphs",
+        "source": "F14 Glyph distribution"
+      },
+      "hypothesis": {
+        "ascending": 66,
+        "descending": 289,
+        "full_eyu": 17,
+        "lunar_limit": 20,
+        "month_eyu": 38,
+        "new_eyu": 36,
+        "north_limit": 20,
+        "south_limit": 7,
+        "suppress_second": true,
+        "year_eyu": 446
+      },
+      "observed_conflicts": [
+        "F14-013-S",
+        "F14-137-S"
+      ]
+    }
+  ],
+  "matching_all_calibration": [
+    {
+      "ascending": 289,
+      "descending": 66,
+      "full_eyu": 17,
+      "lunar_limit": 20,
+      "month_eyu": 38,
+      "new_eyu": 36,
+      "north_limit": 20,
+      "south_limit": 7,
+      "suppress_second": true,
+      "year_eyu": 446
+    }
+  ],
+  "matching_totals_alone": 223,
+  "matching_totals_and_observations": 6,
+  "predictions_before_month_checks": [
+    {
+      "hypothesis": {
+        "ascending": 279,
+        "descending": 56,
+        "full_eyu": 17,
+        "lunar_limit": 20,
+        "month_eyu": 38,
+        "new_eyu": 36,
+        "north_limit": 20,
+        "south_limit": 7,
+        "suppress_second": true,
+        "year_eyu": 446
+      },
+      "month_149": "lunar",
+      "month_78": "both"
+    },
+    {
+      "hypothesis": {
+        "ascending": 281,
+        "descending": 58,
+        "full_eyu": 17,
+        "lunar_limit": 20,
+        "month_eyu": 38,
+        "new_eyu": 36,
+        "north_limit": 20,
+        "south_limit": 7,
+        "suppress_second": true,
+        "year_eyu": 446
+      },
+      "month_149": "lunar",
+      "month_78": "both"
+    },
+    {
+      "hypothesis": {
+        "ascending": 283,
+        "descending": 60,
+        "full_eyu": 17,
+        "lunar_limit": 20,
+        "month_eyu": 38,
+        "new_eyu": 36,
+        "north_limit": 20,
+        "south_limit": 7,
+        "suppress_second": true,
+        "year_eyu": 446
+      },
+      "month_149": "lunar",
+      "month_78": "both"
+    },
+    {
+      "hypothesis": {
+        "ascending": 285,
+        "descending": 62,
+        "full_eyu": 17,
+        "lunar_limit": 20,
+        "month_eyu": 38,
+        "new_eyu": 36,
+        "north_limit": 20,
+        "south_limit": 7,
+        "suppress_second": true,
+        "year_eyu": 446
+      },
+      "month_149": "lunar",
+      "month_78": "both"
+    },
+    {
+      "hypothesis": {
+        "ascending": 287,
+        "descending": 64,
+        "full_eyu": 17,
+        "lunar_limit": 20,
+        "month_eyu": 38,
+        "new_eyu": 36,
+        "north_limit": 20,
+        "south_limit": 7,
+        "suppress_second": true,
+        "year_eyu": 446
+      },
+      "month_149": "lunar",
+      "month_78": "both"
+    },
+    {
+      "hypothesis": {
+        "ascending": 289,
+        "descending": 66,
+        "full_eyu": 17,
+        "lunar_limit": 20,
+        "month_eyu": 38,
+        "new_eyu": 36,
+        "north_limit": 20,
+        "south_limit": 7,
+        "suppress_second": true,
+        "year_eyu": 446
+      },
+      "month_149": "both",
+      "month_78": "solar"
+    }
+  ],
+  "scope": "Calibration only. D=0..445, A opposite, south=7 or 20, suppression on or off.",
+  "tested": 1784
+}

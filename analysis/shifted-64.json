@@ -1,0 +1,400 @@
+{
+  "calibration": {
+    "basis": "Selected published readings and explicit model outputs from the paper used to set the rules.",
+    "counterexamples": 0,
+    "readings": [
+      {
+        "absence_basis": null,
+        "id": "F14-013-S",
+        "kind": "solar",
+        "locator": "Saros 13, Fig. 6B, bright orange solar cell and Glyph distribution",
+        "month": 13,
+        "note": "Freeth uses this glyph to choose the descending node.",
+        "outcome": "match",
+        "predicted": true,
+        "status": "observed",
+        "value": true
+      },
+      {
+        "absence_basis": null,
+        "id": "F14-078-S",
+        "kind": "solar",
+        "locator": "Saros 78, Fig. 4, labeled inset and worked example",
+        "month": 78,
+        "note": "Red eta. No negative lunar reading is inferred.",
+        "outcome": "match",
+        "predicted": true,
+        "status": "observed",
+        "value": true
+      },
+      {
+        "absence_basis": null,
+        "id": "F14-137-L",
+        "kind": "lunar",
+        "locator": "Saros 137, Fig. 4, labeled inset, first line",
+        "month": 137,
+        "note": "Red sigma. The separate daytime notation is outside scope.",
+        "outcome": "match",
+        "predicted": true,
+        "status": "observed",
+        "value": true
+      },
+      {
+        "absence_basis": null,
+        "id": "F14-137-S",
+        "kind": "solar",
+        "locator": "Saros 137, Fig. 4, labeled inset, second line",
+        "month": 137,
+        "note": "Red eta as a solar sign.",
+        "outcome": "match",
+        "predicted": true,
+        "status": "observed",
+        "value": true
+      },
+      {
+        "absence_basis": null,
+        "id": "F14-149-L",
+        "kind": "lunar",
+        "locator": "Glyph distribution, comparison of Glyph 149 with the earlier model",
+        "month": 149,
+        "note": "Published EYM prediction only.",
+        "outcome": "skipped",
+        "predicted": true,
+        "status": "reconstructed",
+        "value": true
+      },
+      {
+        "absence_basis": null,
+        "id": "F14-149-S",
+        "kind": "solar",
+        "locator": "Glyph distribution, comparison of Glyph 149 with the earlier model",
+        "month": 149,
+        "note": "EYM adds this prediction relative to the earlier model.",
+        "outcome": "skipped",
+        "predicted": false,
+        "status": "reconstructed",
+        "value": true
+      }
+    ],
+    "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4116162/",
+    "role": "calibration",
+    "sha256": "6dc9e5820b1218206740d3fe4532fe336f0dde6cdf40c55673148d0fa86caf36",
+    "skipped": 2,
+    "source": "F14",
+    "tested": 4,
+    "verdict": "compatible"
+  },
+  "counts": {
+    "both": 15,
+    "glyphs": 51,
+    "lunar": 38,
+    "lunar_candidates": 41,
+    "lunar_only": 23,
+    "months": 223,
+    "none": 172,
+    "solar": 28,
+    "solar_only": 13,
+    "suppressed": 3
+  },
+  "gears": {
+    "checks": [
+      {
+        "actual": "940/4237",
+        "expected": "940/4237",
+        "id": "saros_turns_per_year",
+        "match": true
+      },
+      {
+        "actual": "1/12",
+        "expected": "1/12",
+        "id": "exeligmos_per_saros_turn",
+        "match": true
+      },
+      {
+        "actual": "235/12711",
+        "expected": "235/12711",
+        "id": "exeligmos_turns_per_year",
+        "match": true
+      },
+      {
+        "actual": "4",
+        "expected": "4",
+        "id": "saros_turns_in_223_months",
+        "match": true
+      },
+      {
+        "actual": "1",
+        "expected": "1",
+        "id": "exeligmos_turns_in_669_months",
+        "match": true
+      }
+    ],
+    "hypothetical_m3": 27,
+    "meshes": [
+      "b2/l1=64/38",
+      "l2/m1=53/96",
+      "m3/e3=27/223",
+      "e4/f1=188/53",
+      "f2/g1=30/54",
+      "g2/h1=20/60",
+      "h2/i1=15/60"
+    ],
+    "source": "F06, Supplementary Notes 3, pp. 19-20",
+    "status": "reconstructed"
+  },
+  "holdout": {
+    "basis": null,
+    "counterexamples": 0,
+    "readings": [],
+    "reference": null,
+    "role": "holdout",
+    "sha256": null,
+    "skipped": 0,
+    "source": null,
+    "tested": 0,
+    "verdict": "untested"
+  },
+  "hypothesis": {
+    "ascending": 287,
+    "descending": 64,
+    "full_eyu": 17,
+    "lunar_limit": 20,
+    "month_eyu": 38,
+    "new_eyu": 36,
+    "north_limit": 20,
+    "south_limit": 7,
+    "suppress_second": true,
+    "year_eyu": 446
+  },
+  "reproduction": {
+    "checks": 35,
+    "failures": [
+      {
+        "actual": "both",
+        "expected": "solar",
+        "id": "glyph[78]",
+        "source": "F14 Fig. 4"
+      },
+      {
+        "actual": "lunar",
+        "expected": "both",
+        "id": "glyph[149]",
+        "source": "F14 Glyph distribution"
+      },
+      {
+        "actual": 18,
+        "expected": 20,
+        "id": "solar_north[13]",
+        "source": "F14 Fig. 7"
+      },
+      {
+        "actual": null,
+        "expected": 19,
+        "id": "solar_north[149]",
+        "source": "F14 Fig. 7"
+      },
+      {
+        "actual": 16,
+        "expected": 18,
+        "id": "solar_north[60]",
+        "source": "F14 Fig. 7"
+      },
+      {
+        "actual": 19,
+        "expected": 17,
+        "id": "solar_north[102]",
+        "source": "F14 Fig. 7"
+      },
+      {
+        "actual": 14,
+        "expected": 16,
+        "id": "solar_north[107]",
+        "source": "F14 Fig. 7"
+      },
+      {
+        "actual": 17,
+        "expected": 15,
+        "id": "solar_north[55]",
+        "source": "F14 Fig. 7"
+      },
+      {
+        "actual": 12,
+        "expected": 14,
+        "id": "solar_north[154]",
+        "source": "F14 Fig. 7"
+      },
+      {
+        "actual": 15,
+        "expected": 13,
+        "id": "solar_north[8]",
+        "source": "F14 Fig. 7"
+      },
+      {
+        "actual": 10,
+        "expected": 12,
+        "id": "solar_north[201]",
+        "source": "F14 Fig. 7"
+      },
+      {
+        "actual": 13,
+        "expected": 11,
+        "id": "solar_north[184]",
+        "source": "F14 Fig. 7"
+      },
+      {
+        "actual": 8,
+        "expected": 10,
+        "id": "solar_north[25]",
+        "source": "F14 Fig. 7"
+      },
+      {
+        "actual": 11,
+        "expected": 9,
+        "id": "solar_north[137]",
+        "source": "F14 Fig. 7"
+      },
+      {
+        "actual": 6,
+        "expected": 8,
+        "id": "solar_north[72]",
+        "source": "F14 Fig. 7"
+      },
+      {
+        "actual": 9,
+        "expected": 7,
+        "id": "solar_north[90]",
+        "source": "F14 Fig. 7"
+      },
+      {
+        "actual": 4,
+        "expected": 6,
+        "id": "solar_north[119]",
+        "source": "F14 Fig. 7"
+      },
+      {
+        "actual": 7,
+        "expected": 5,
+        "id": "solar_north[43]",
+        "source": "F14 Fig. 7"
+      },
+      {
+        "actual": 2,
+        "expected": 4,
+        "id": "solar_north[166]",
+        "source": "F14 Fig. 7"
+      },
+      {
+        "actual": 5,
+        "expected": 3,
+        "id": "solar_north[219]",
+        "source": "F14 Fig. 7"
+      },
+      {
+        "actual": 0,
+        "expected": 2,
+        "id": "solar_north[213]",
+        "source": "F14 Fig. 7"
+      },
+      {
+        "actual": 3,
+        "expected": 1,
+        "id": "solar_north[172]",
+        "source": "F14 Fig. 7"
+      },
+      {
+        "actual": -2,
+        "expected": 0,
+        "id": "solar_north[37]",
+        "source": "F14 Fig. 7"
+      },
+      {
+        "actual": 1,
+        "expected": -1,
+        "id": "solar_north[125]",
+        "source": "F14 Fig. 7"
+      },
+      {
+        "actual": -4,
+        "expected": -2,
+        "id": "solar_north[84]",
+        "source": "F14 Fig. 7"
+      },
+      {
+        "actual": -1,
+        "expected": -3,
+        "id": "solar_north[78]",
+        "source": "F14 Fig. 7"
+      },
+      {
+        "actual": -6,
+        "expected": -4,
+        "id": "solar_north[131]",
+        "source": "F14 Fig. 7"
+      },
+      {
+        "actual": -3,
+        "expected": -5,
+        "id": "solar_north[31]",
+        "source": "F14 Fig. 7"
+      },
+      {
+        "actual": null,
+        "expected": -6,
+        "id": "solar_north[178]",
+        "source": "F14 Fig. 7"
+      },
+      {
+        "actual": -5,
+        "expected": -7,
+        "id": "solar_north[207]",
+        "source": "F14 Fig. 7"
+      }
+    ],
+    "matches_totals": true
+  },
+  "selected": [
+    {
+      "candidate": true,
+      "full": {
+        "eyu": 267,
+        "node": "A",
+        "north": 20,
+        "offset": -20
+      },
+      "glyph": "both",
+      "lunar": true,
+      "new": {
+        "eyu": 286,
+        "node": "A",
+        "north": -1,
+        "offset": -1
+      },
+      "number": 78,
+      "solar": true
+    },
+    {
+      "candidate": true,
+      "full": {
+        "eyu": 289,
+        "node": "A",
+        "north": -2,
+        "offset": 2
+      },
+      "glyph": "lunar",
+      "lunar": true,
+      "new": {
+        "eyu": 308,
+        "node": "A",
+        "north": 21,
+        "offset": 21
+      },
+      "number": 149,
+      "solar": false
+    }
+  ],
+  "suppressed_months": [
+    79,
+    126,
+    214
+  ]
+}

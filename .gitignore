@@ -1,0 +1,33 @@
+__pycache__/
+*.py[cod]
+.ruff_cache/
+/.coverage
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+
+# Private review, editorial notes and local credentials
+/.local-review/
+/.private/
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.kdbx
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# Ad hoc exports from the CLI examples. The named research fixtures
+# under analysis/ and followup/ are deliberate regression inputs.
+/*.csv
+/*.json
+/data/independent.json
